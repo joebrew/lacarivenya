@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Carivenya — Pells d'ovella artesanals</title>
+  <meta
+    name="description"
+    content="La Carivenya: granja familiar d'ovelles a la Pobla de Carivenys. Pells d'ovella artesanals, naturals i úniques, directes del ramat a casa teva."
+  />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="La Carivenya — Pells d'ovella artesanals" />
+  <meta
+    property="og:description"
+    content="Granja familiar d'ovelles en pastura extensiva. Pells d'ovella artesanals, càlides i úniques."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ca_ES" />
+  <meta property="og:image" content="assets/images/pastora-ramat.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Favicon (minimal wool/pastoral monogram) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2325221d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23f6f1e7'%3ELC%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inici" class="brand" aria-label="La Carivenya — Inici">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.2" />
+            <path
+              d="M11.5 22.5C11.5 18.5 14 15.5 18 15.5C22 15.5 24.5 18.5 24.5 22.5"
+              stroke="currentColor"
+              stroke-width="1.3"
+              stroke-linecap="round"
+            />
+            <path
+              d="M14 14.5C14 12.2 15.8 10.5 18 10.5C20.2 10.5 22 12.2 22 14.5"
+              stroke="currentColor"
+              stroke-width="1.3"
+              stroke-linecap="round"
+            />
+            <path d="M18 10.5V25.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">La Carivenya</span>
+          <span class="brand-sub">Pells d'ovella artesanals</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegació principal">
+        <a href="#nosaltres">Nosaltres</a>
+        <a href="#pells">Les pells</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contacte">Contacte</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="https://www.instagram.com/lacarivenya/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header-pill header-pill--ig"
+          aria-label="Instagram de La Carivenya"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+            <circle cx="12" cy="12" r="4.2" />
+            <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a
+          href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header-pill header-pill--wa"
+          aria-label="WhatsApp de La Carivenya (+34 618 39 13 15)"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+            <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Obrir el menú"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <a href="#nosaltres" class="mobile-link">Nosaltres</a>
+        <a href="#pells" class="mobile-link">Les pells</a>
+        <a href="#galeria" class="mobile-link">Galeria</a>
+        <a href="#contacte" class="mobile-link">Contacte</a>
+        <div class="mobile-ctas">
+          <a
+            href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--full"
+          >
+            WhatsApp · +34 618 39 13 15
+          </a>
+          <a
+            href="https://www.instagram.com/lacarivenya/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--instagram btn--full"
+          >
+            Instagram · @lacarivenya
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero with muted YouTube background video -->
+    <section class="hero" id="inici" aria-label="Presentació de La Carivenya">
+      <div class="hero-media" aria-hidden="true">
+        <!-- Fallback/poster photo shown while video loads or if autoplay is restricted -->
+        <img
+          src="assets/images/pastura-gos.jpg"
+          alt=""
+          class="hero-poster"
+          fetchpriority="high"
+        />
+
+        <!-- Muted looping YouTube background embed (mounted via YouTube IFrame API with fallback) -->
+        <div class="hero-video-wrap" id="hero-video-wrap">
+          <div id="hero-yt-player" class="hero-video-iframe"></div>
+        </div>
+
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-eyebrow">La Pobla de Carivenys · Granja familiar</p>
+        <h1 class="hero-title">
+          Pells d'ovella artesanals, <em>directes del ramat a casa teva</em>
+        </h1>
+        <p class="hero-lead">
+          Som una petita granja familiar d'ovelles en pastura extensiva. Aprofitem cada pell
+          amb cura i respecte per crear peces naturals, suaus i úniques.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp btn--lg"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+              <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Escriu-nos per WhatsApp</span>
+          </a>
+
+          <a
+            href="https://www.instagram.com/lacarivenya/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--glass btn--lg"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Segueix-nos a @lacarivenya</span>
+          </a>
+        </div>
+
+        <p class="hero-phone">
+          Telèfon i WhatsApp directe:
+          <a href="tel:+34618391315">+34 618 39 13 15</a>
+        </p>
+      </div>
+
+      <div class="hero-bottom">
+        <a href="#nosaltres" class="scroll-cue" aria-label="Baixar a la secció Nosaltres">
+          <span>Descobreix el projecte</span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M10 4v12M5 11l5 5 5-5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="video-toggle"
+          id="video-toggle"
+          aria-label="Pausar el vídeo de fons"
+          title="Pausar / reproduir el vídeo de fons"
+        >
+          <svg class="icon-pause" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <rect x="5" y="4" width="3.5" height="12" rx="1" />
+            <rect x="11.5" y="4" width="3.5" height="12" rx="1" />
+          </svg>
+          <svg class="icon-play" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" hidden>
+            <path d="M6 4.5l10 5.5-10 5.5V4.5Z" />
+          </svg>
+          <span class="video-toggle-label">Pausar vídeo</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Section: La nostra granja -->
+    <section class="section section--cream" id="nosaltres">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy reveal">
+            <p class="eyebrow">La nostra granja</p>
+            <h2 class="section-title">Un ramat familiar, un ofici fet amb calma</h2>
+            <p class="body-lg">
+              A <strong>La Carivenya</strong> cuidem el nostre ramat d'ovelles dia rere dia pels
+              camps, camins i boscos de la Pobla de Carivenys. Creiem en una ramaderia petita,
+              extensiva i arrelada a la terra.
+            </p>
+            <p class="body-text">
+              De manera natural i circular, aprofitem les pells dels nostres animals perquè no es
+              perdi res. Cada peça es prepara amb cura i conserva la calidesa, el color i la
+              suavitat autèntica de la llana natural.
+            </p>
+
+            <div class="story-pillars">
+              <article class="pillar">
+                <span class="pillar-num">01</span>
+                <div>
+                  <h3>Pastura en llibertat</h3>
+                  <p>
+                    Les nostres ovelles surten a pasturar a l'aire lliure, cuidant l'entorn i
+                    mantenint viu el paisatge rural.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar">
+                <span class="pillar-num">02</span>
+                <div>
+                  <h3>Aprofitament circular</h3>
+                  <p>
+                    Donem una segona vida a cada pell amb un treball artesanal i respectuós, lluny
+                    de la producció industrial.
+                  </p>
+                </div>
+              </article>
+
+              <article class="pillar">
+                <span class="pillar-num">03</span>
+                <div>
+                  <h3>Sense presses ni tints</h3>
+                  <p>
+                    Cada peça manté la seva mida, densitat i tonalitat natural — blanca, crema o
+                    amb taques marrons irrepetibles.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="story-photos reveal">
+            <figure class="photo-card photo-card--primary">
+              <img
+                src="assets/images/pastora-ramat.jpg"
+                alt="Pastora de La Carivenya amb el gaiato caminant davant del ramat d'ovelles al prat"
+                loading="lazy"
+                data-lightbox
+                data-caption="Acompanyant el ramat pels prats de La Carivenya."
+              />
+            </figure>
+            <figure class="photo-card photo-card--secondary">
+              <img
+                src="assets/images/cami-ovelles.jpg"
+                alt="Ramat d'ovelles seguint la pastora per un camí rural al capvespre"
+                loading="lazy"
+                data-lightbox
+                data-caption="De tornada pel camí amb les ovelles al capvespre."
+              />
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Les pells artesanals -->
+    <section class="section section--linen" id="pells">
+      <div class="container">
+        <div class="craft-grid">
+          <div class="craft-visuals reveal">
+            <figure class="craft-photo craft-photo--tall">
+              <img
+                src="assets/images/pell-artesanal.jpg"
+                alt="Preparació i segellat artesanal d'una pell d'ovella de La Carivenya"
+                loading="lazy"
+                data-lightbox
+                data-caption="Acabat i segellat a mà de cada pell d'ovella de La Carivenya."
+              />
+            </figure>
+            <figure class="craft-photo craft-photo--detail">
+              <img
+                src="assets/images/detall-llana.jpg"
+                alt="Detall de la suavitat i els colors naturals d'una pell d'ovella artesanal"
+                loading="lazy"
+                data-lightbox
+                data-caption="Llana esponjosa i colors 100% naturals, sense tints artificials."
+              />
+              <figcaption>Textura 100% natural</figcaption>
+            </figure>
+          </div>
+
+          <div class="craft-content reveal">
+            <p class="eyebrow">Les nostres pells</p>
+            <h2 class="section-title">Suavitat natural per a qualsevol racó de casa</h2>
+            <p class="body-lg">
+              Les pells d'ovella són termoreguladores per naturalesa: càlides i acollidores a
+              l'hivern, agradables i transpirables durant tot l'any.
+            </p>
+
+            <ul class="uses-list">
+              <li>
+                <span class="uses-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Sobre butaques, sofàs o bancs</strong>
+                  <span>Converteixen qualsevol racó en un espai càlid i acollidor.</span>
+                </div>
+              </li>
+              <li>
+                <span class="uses-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Com a catifa natural</strong>
+                  <span>Perfectes al peu del llit, a la sala d'estar o a l'habitació dels infants.</span>
+                </div>
+              </li>
+              <li>
+                <span class="uses-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Un regal autèntic i durador</strong>
+                  <span>Una peça local, feta amb ofici i pensada per durar tota la vida.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="order-box">
+              <h3>Com aconseguir la teva pell?</h3>
+              <p>
+                Com que <strong>no hi ha dues pells iguals</strong>, t'ensenyem per foto o vídeo les
+                peces disponibles en aquest moment perquè puguis triar exactament la que t'enamori.
+              </p>
+              <div class="order-actions">
+                <a
+                  href="https://wa.me/34618391315?text=Hola!%20Podeu%20ensenyar-me%20les%20pells%20d%27ovella%20que%20teniu%20disponibles?"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--whatsapp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+                    <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+                  </svg>
+                  <span>Demana fotos per WhatsApp</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/lacarivenya/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--outline-dark"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                    <circle cx="12" cy="12" r="4.2" />
+                    <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+                  </svg>
+                  <span>Veure a @lacarivenya</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Galeria visual d'Instagram -->
+    <section class="section section--cream" id="galeria">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">Del camp a la llar</p>
+            <h2 class="section-title">El nostre dia a dia en imatges</h2>
+          </div>
+          <a
+            href="https://www.instagram.com/lacarivenya/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ig-handle-link"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+            </svg>
+            <span>@lacarivenya</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="gallery-mosaic reveal">
+          <figure class="gallery-item gallery-item--wide">
+            <img
+              src="assets/images/pastura-gos.jpg"
+              alt="El ramat d'ovelles pasturant en un prat verd amb el gos mastí i la pastora"
+              loading="lazy"
+              data-lightbox
+              data-caption="El ramat pasturant als prats verds, sempre ben protegit."
+            />
+            <figcaption>Pastura i bosc</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="assets/images/cami-ovelles.jpg"
+              alt="Les ovelles caminant juntes darrere la pastora al capvespre"
+              loading="lazy"
+              data-lightbox
+              data-caption="Tornant cap al corral al capvespre."
+            />
+            <figcaption>Al capvespre</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="assets/images/pell-artesanal.jpg"
+              alt="Acabat manual i segellat d'una pell d'ovella de La Carivenya"
+              loading="lazy"
+              data-lightbox
+              data-caption="Segellant a mà cada pell abans d'arribar a casa teva."
+            />
+            <figcaption>Acabat a mà</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="assets/images/detall-llana.jpg"
+              alt="Tacte suau de la llana natural d'una pell d'ovella"
+              loading="lazy"
+              data-lightbox
+              data-caption="Suavitat i tonalitats 100% naturals de la llana."
+            />
+            <figcaption>Llana natural</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <img
+              src="assets/images/pastora-ramat.jpg"
+              alt="La pastora amb el seu gaiato caminant davant les ovelles sota la llum daurada"
+              loading="lazy"
+              data-lightbox
+              data-caption="Tardes de sol i calma amb el ramat."
+            />
+            <figcaption>Ofici de pastora</figcaption>
+          </figure>
+        </div>
+
+        <!-- Prominent Instagram Banner -->
+        <div class="ig-banner reveal">
+          <div class="ig-banner-text">
+            <p class="eyebrow">Segueix-nos</p>
+            <h3>Descobreix el dia a dia del ramat i les noves pells a Instagram</h3>
+            <p>
+              Compartim els naixements dels xais, les sortides a pasturar i les pells acabades de
+              preparar a <strong>@lacarivenya</strong>.
+            </p>
+          </div>
+          <a
+            href="https://www.instagram.com/lacarivenya/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--instagram btn--lg"
+          >
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+              <circle cx="12" cy="12" r="4.2" />
+              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+            </svg>
+            <span>Obrir @lacarivenya</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Contacte directe -->
+    <section class="section section--earth" id="contacte">
+      <div class="container">
+        <div class="contact-header reveal">
+          <p class="eyebrow eyebrow--light">Contacte directe</p>
+          <h2 class="section-title section-title--light">Parlem-ne? T'atenem personalment</h2>
+          <p class="contact-lead">
+            Si vols veure les pells disponibles, consultar preus o enviaments, escriu-nos
+            directament. Som una família i et respondrem tan aviat com puguem.
+          </p>
+        </div>
+
+        <div class="contact-cards reveal">
+          <article class="contact-card contact-card--wa">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+                <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <p class="contact-card-label">WhatsApp i telèfon</p>
+            <h3 class="contact-card-value">+34 618 39 13 15</h3>
+            <p class="contact-card-desc">
+              La manera més ràpida de preguntar per les pells disponibles i rebre fotos al moment.
+            </p>
+            <div class="contact-card-actions">
+              <a
+                href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--full"
+              >
+                Enviar un WhatsApp
+              </a>
+              <a href="tel:+34618391315" class="contact-secondary-link">
+                O truca'ns directament al +34 618 39 13 15
+              </a>
+            </div>
+          </article>
+
+          <article class="contact-card contact-card--ig">
+            <div class="contact-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+                <circle cx="12" cy="12" r="4.2" />
+                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+              </svg>
+            </div>
+            <p class="contact-card-label">Instagram</p>
+            <h3 class="contact-card-value">@lacarivenya</h3>
+            <p class="contact-card-desc">
+              Segueix la vida a la granja, descobreix les noves pells i envia'ns un missatge directe.
+            </p>
+            <div class="contact-card-actions">
+              <a
+                href="https://www.instagram.com/lacarivenya/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--instagram btn--full"
+              >
+                Visitar Instagram
+              </a>
+              <span class="contact-secondary-note">instagram.com/lacarivenya</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="contact-location reveal">
+          La Pobla de Carivenys · Santa Coloma de Queralt (Conca de Barberà, Catalunya)
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-name">La Carivenya</span>
+        <span class="footer-tagline">Granja familiar d'ovelles · Pells artesanals</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="#nosaltres">Nosaltres</a>
+        <a href="#pells">Les pells</a>
+        <a href="#galeria">Galeria</a>
+        <a
+          href="https://www.instagram.com/lacarivenya/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram
+        </a>
+        <a
+          href="https://wa.me/34618391315"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp
+        </a>
+      </div>
+
+      <p class="footer-copy">© <span id="year">2026</span> La Carivenya. Fet amb estima des del camp.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a
+    href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Contacta per WhatsApp al +34 618 39 13 15"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+      <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de la fotografia" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tancar la imatge">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </svg>
+    </button>
+    <figure class="lightbox-figure">
+      <img alt="" id="lightbox-img" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
