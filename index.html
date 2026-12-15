@@ -21,49 +21,28 @@
   <meta property="og:locale" content="ca_ES" />
   <meta property="og:image" content="https://lacarivenya.com/assets/images/pells-rotllos.jpg" />
 
-  <!-- Fonts -->
+  <!-- Fonts: Swiss grotesque + quiet editorial serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500&display=swap"
     rel="stylesheet"
   />
 
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%2325221d'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23f6f1e7'%3ELC%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111111'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='400' letter-spacing='2' font-size='22' fill='%23ffffff'%3ELC%3C/text%3E%3C/svg%3E"
   />
 
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Header -->
+  <!-- Minimalist Architectural Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#inici" class="brand" aria-label="La Carivenya — Inici">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.2" />
-            <path
-              d="M11.5 22.5C11.5 18.5 14 15.5 18 15.5C22 15.5 24.5 18.5 24.5 22.5"
-              stroke="currentColor"
-              stroke-width="1.3"
-              stroke-linecap="round"
-            />
-            <path
-              d="M14 14.5C14 12.2 15.8 10.5 18 10.5C20.2 10.5 22 12.2 22 14.5"
-              stroke="currentColor"
-              stroke-width="1.3"
-              stroke-linecap="round"
-            />
-            <path d="M18 10.5V25.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
-          </svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">La Carivenya</span>
-          <span class="brand-sub">100% Pell de Xai</span>
-        </span>
+        <span class="brand-name">La Carivenya</span>
       </a>
 
       <nav class="main-nav" aria-label="Navegació principal">
@@ -78,13 +57,13 @@
           href="https://www.instagram.com/lacarivenya/"
           target="_blank"
           rel="noopener noreferrer"
-          class="header-pill header-pill--ig"
+          class="header-link"
           aria-label="Instagram de La Carivenya"
         >
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-            <circle cx="12" cy="12" r="4.2" />
-            <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.4" cy="6.6" r="0.8" fill="currentColor" stroke="none" />
           </svg>
           <span>Instagram</span>
         </a>
@@ -92,10 +71,10 @@
           href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
           target="_blank"
           rel="noopener noreferrer"
-          class="header-pill header-pill--wa"
+          class="header-btn"
           aria-label="WhatsApp de La Carivenya (+34 618 39 13 15)"
         >
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
             <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
           </svg>
@@ -128,7 +107,7 @@
             href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn--whatsapp btn--full"
+            class="btn btn--solid btn--full"
           >
             WhatsApp · +34 618 39 13 15
           </a>
@@ -136,7 +115,7 @@
             href="https://www.instagram.com/lacarivenya/"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn--instagram btn--full"
+            class="btn btn--outline btn--full"
           >
             Instagram · @lacarivenya
           </a>
@@ -146,7 +125,7 @@
   </header>
 
   <main>
-    <!-- Hero with muted YouTube background video -->
+    <!-- Full-Bleed Architectural Hero with Muted YouTube Background -->
     <section class="hero" id="inici" aria-label="La Carivenya">
       <div class="hero-media" aria-hidden="true">
         <img
@@ -163,123 +142,133 @@
         <div class="hero-scrim"></div>
       </div>
 
-      <div class="container hero-content">
-        <p class="hero-eyebrow">La Pobla de Carivenys</p>
-        <h1 class="hero-title">
-          Pells d'ovella artesanals, <em>directes del ramat</em>
-        </h1>
-        <p class="hero-lead">
-          Naturals, suaus i úniques. Sense tints artificials.
-        </p>
-
-        <div class="hero-actions">
-          <a
-            href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--whatsapp btn--lg"
-          >
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
-              <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
-            </svg>
-            <span>WhatsApp · +34 618 39 13 15</span>
-          </a>
-
-          <a
-            href="https://www.instagram.com/lacarivenya/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn--glass btn--lg"
-          >
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-              <circle cx="12" cy="12" r="4.2" />
-              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
-            </svg>
-            <span>@lacarivenya</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="hero-bottom">
-        <a href="#pells" class="scroll-cue" aria-label="Veure les pells">
-          <span>Les pells</span>
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-            <path d="M10 4v12M5 11l5 5 5-5" stroke-linecap="round" stroke-linejoin="round" />
-          </svg>
-        </a>
-
-        <button
-          type="button"
-          class="video-toggle"
-          id="video-toggle"
-          aria-label="Pausar el vídeo de fons"
-          title="Pausar / reproduir el vídeo de fons"
-        >
-          <svg class="icon-pause" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-            <rect x="5" y="4" width="3.5" height="12" rx="1" />
-            <rect x="11.5" y="4" width="3.5" height="12" rx="1" />
-          </svg>
-          <svg class="icon-play" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" hidden>
-            <path d="M6 4.5l10 5.5-10 5.5V4.5Z" />
-          </svg>
-          <span class="video-toggle-label">Pausar vídeo</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- Section 1: Les pells & Uses (Visual-first) -->
-    <section class="section section--cream" id="pells">
-      <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">Les pells</p>
-            <h2 class="section-title">Cada peça és única</h2>
-          </div>
-          <p class="section-note">
-            100% pell de xai i ovella, en tons naturals.
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">La Pobla de Carivenys — 100% Pell de Xai</p>
+          <h1 class="hero-title">
+            Pells d'ovella artesanals, <em>directes del ramat.</em>
+          </h1>
+          <p class="hero-lead">
+            Naturals, suaus i úniques. Sense tints artificials.
           </p>
         </div>
 
-        <!-- 4-photo visual showcase of the pelts -->
+        <div class="hero-cta-col">
+          <div class="hero-actions">
+            <a
+              href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--light"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+                <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+              </svg>
+              <span>WhatsApp · +34 618 39 13 15</span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/lacarivenya/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline-light"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.4" cy="6.6" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+              <span>@lacarivenya</span>
+            </a>
+          </div>
+
+          <div class="hero-meta-row">
+            <a href="#pells" class="scroll-cue" aria-label="Veure les pells">
+              <span>Explorar</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+
+            <button
+              type="button"
+              class="video-toggle"
+              id="video-toggle"
+              aria-label="Pausar el vídeo de fons"
+              title="Pausar / reproduir el vídeo de fons"
+            >
+              <svg class="icon-pause" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <rect x="5" y="4" width="3" height="12" />
+                <rect x="12" y="4" width="3" height="12" />
+              </svg>
+              <svg class="icon-play" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" hidden>
+                <path d="M6 4.5l10 5.5-10 5.5V4.5Z" />
+              </svg>
+              <span class="video-toggle-label">Pausar vídeo</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: Les pells & Uses -->
+    <section class="section section--white" id="pells">
+      <div class="container">
+        <div class="section-bar reveal">
+          <p class="micro-label">Les pells</p>
+          <p class="micro-note">100% pell de xai i ovella · Tons naturals</p>
+        </div>
+
+        <div class="section-intro reveal">
+          <h2 class="section-title">Cada peça és única.</h2>
+        </div>
+
+        <!-- Sharp editorial 3-frame pelt spread -->
         <div class="pelt-strip reveal">
-          <figure class="vis-card vis-card--span2">
-            <img
-              src="assets/images/pells-rotllos.jpg"
-              alt="Pells de xai enrotllades amb l'etiqueta de La Carivenya"
-              loading="lazy"
-              data-lightbox
-              data-caption="100% pell de xai de La Carivenya, llestes per regalar o estrenar."
-            />
+          <figure class="frame frame--wide">
+            <div class="frame-media">
+              <img
+                src="assets/images/pells-rotllos.jpg"
+                alt="Pells de xai enrotllades amb l'etiqueta de La Carivenya"
+                loading="lazy"
+                data-lightbox
+                data-caption="100% pell de xai de La Carivenya, en tons naturals."
+              />
+            </div>
+            <figcaption>Selecció de pells enrotllades</figcaption>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/pell-blanca.jpg"
-              alt="Pell d'ovella blanca natural"
-              loading="lazy"
-              data-lightbox
-              data-caption="Pell natural en to crema clar."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/pell-blanca.jpg"
+                alt="Pell d'ovella blanca natural"
+                loading="lazy"
+                data-lightbox
+                data-caption="Pell natural en to crema clar."
+              />
+            </div>
+            <figcaption>Crema natural</figcaption>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/pell-marro.jpg"
-              alt="Pell d'ovella marró fosc natural"
-              loading="lazy"
-              data-lightbox
-              data-caption="Pell natural en to marró fosc."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/pell-marro.jpg"
+                alt="Pell d'ovella marró fosc natural"
+                loading="lazy"
+                data-lightbox
+                data-caption="Pell natural en to marró fosc."
+              />
+            </div>
+            <figcaption>Marró fosc</figcaption>
           </figure>
         </div>
 
-        <!-- Uses split: crisp list + real-life usage photography -->
+        <!-- Architectural hairline uses index + 4-photo editorial grid -->
         <div class="uses-split reveal">
           <div class="uses-panel">
-            <p class="eyebrow">Com gaudir-ne</p>
-            <h3 class="uses-title">Càlides a l'hivern, agradables tot l'any</h3>
+            <p class="micro-label">Usos</p>
+            <h3 class="uses-heading">Càlides a l'hivern, agradables tot l'any.</h3>
 
-            <ul class="uses-chips">
+            <ul class="uses-ledger">
               <li>Com a element decoratiu</li>
               <li>Sobre cadires, sofàs o el seient del cotxe</li>
               <li>Com a estora de joc infantil</li>
@@ -290,25 +279,25 @@
             </ul>
 
             <div class="order-inline">
-              <p>T'ensenyem les pells disponibles ara mateix per foto o vídeo.</p>
+              <p>T'ensenyem les peces disponibles ara mateix per foto o vídeo.</p>
               <div class="order-actions">
                 <a
                   href="https://wa.me/34618391315?text=Hola!%20Podeu%20ensenyar-me%20les%20pells%20disponibles?"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn--whatsapp"
+                  class="btn btn--solid"
                 >
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                     <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
                     <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
                   </svg>
-                  <span>Demana fotos per WhatsApp</span>
+                  <span>Consultar per WhatsApp</span>
                 </a>
                 <a
                   href="https://www.instagram.com/lacarivenya/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn--outline-dark"
+                  class="btn btn--outline"
                 >
                   <span>@lacarivenya</span>
                 </a>
@@ -317,126 +306,153 @@
           </div>
 
           <div class="uses-collage">
-            <figure class="vis-card">
-              <img
-                src="assets/images/us-bressol.jpg"
-                alt="Nadó descansant al bressol sobre una pell d'ovella suau"
-                loading="lazy"
-                data-lightbox
-                data-caption="Al bressol o al cotxet del nadó."
-              />
-              <figcaption>Al bressol</figcaption>
+            <figure class="frame">
+              <div class="frame-media">
+                <img
+                  src="assets/images/us-bressol.jpg"
+                  alt="Nadó descansant al bressol sobre una pell d'ovella suau"
+                  loading="lazy"
+                  data-lightbox
+                  data-caption="Al bressol o al cotxet del nadó."
+                />
+              </div>
+              <figcaption>Bressol i cotxet</figcaption>
             </figure>
-            <figure class="vis-card">
-              <img
-                src="assets/images/us-nena-llegint.jpg"
-                alt="Infant llegint un conte assegut sobre una pell pigallada"
-                loading="lazy"
-                data-lightbox
-                data-caption="Estora de joc i lectura infantil."
-              />
-              <figcaption>Joc infantil</figcaption>
+            <figure class="frame">
+              <div class="frame-media">
+                <img
+                  src="assets/images/us-nena-llegint.jpg"
+                  alt="Infant llegint un conte assegut sobre una pell pigallada"
+                  loading="lazy"
+                  data-lightbox
+                  data-caption="Com a estora de joc infantil."
+                />
+              </div>
+              <figcaption>Estora de joc infantil</figcaption>
             </figure>
-            <figure class="vis-card">
-              <img
-                src="assets/images/us-gat.jpg"
-                alt="Gat descansant damunt d'una pell d'ovella natural"
-                loading="lazy"
-                data-lightbox
-                data-caption="Llit per als animals de companyia."
-              />
+            <figure class="frame">
+              <div class="frame-media">
+                <img
+                  src="assets/images/us-gat.jpg"
+                  alt="Gat descansant damunt d'una pell d'ovella natural"
+                  loading="lazy"
+                  data-lightbox
+                  data-caption="Com a llit per als animals de companyia."
+                />
+              </div>
               <figcaption>Animals de companyia</figcaption>
             </figure>
-            <figure class="vis-card">
-              <img
-                src="assets/images/us-nado-blanc-negre.jpg"
-                alt="Nadó jugant sobre una pell d'ovella blanca i negra al terra"
-                loading="lazy"
-                data-lightbox
-                data-caption="A peu de llit o com a catifa natural."
-              />
-              <figcaption>Catifa natural</figcaption>
+            <figure class="frame">
+              <div class="frame-media">
+                <img
+                  src="assets/images/us-nado-blanc-negre.jpg"
+                  alt="Nadó jugant sobre una pell d'ovella blanca i negra al terra"
+                  loading="lazy"
+                  data-lightbox
+                  data-caption="A peu de llit o com a element decoratiu."
+                />
+              </div>
+              <figcaption>Decoració i peu de llit</figcaption>
             </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 2: El ramat (Visual photo grid, concise) -->
-    <section class="section section--linen" id="ramat">
+    <!-- Section 2: El ramat (Architectural Chalk Stone Editorial Grid) -->
+    <section class="section section--stone" id="ramat">
       <div class="container">
-        <div class="section-head reveal">
-          <div>
-            <p class="eyebrow">El ramat</p>
-            <h2 class="section-title">Del camp a casa teva</h2>
-          </div>
-          <p class="section-note">
-            Pastura extensiva a la Pobla de Carivenys i aprofitament artesanal de cada pell.
+        <div class="section-bar reveal">
+          <p class="micro-label">El ramat</p>
+          <p class="micro-note">La Pobla de Carivenys · Pastura extensiva</p>
+        </div>
+
+        <div class="section-intro section-intro--split reveal">
+          <h2 class="section-title">Del camp a casa teva.</h2>
+          <p class="section-lead">
+            Aprofitament circular i acabat artesanal de cada pell, directament del nostre ramat.
           </p>
         </div>
 
         <div class="flock-grid reveal">
-          <figure class="vis-card flock-card--lg">
-            <img
-              src="assets/images/ramat-familia.jpg"
-              alt="Amb un xai negre i les ovelles al corral"
-              loading="lazy"
-              data-lightbox
-              data-caption="El nostre ramat a la Pobla de Carivenys."
-            />
+          <figure class="frame flock-card--lg">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-familia.jpg"
+                alt="Amb un xai negre i les ovelles al corral"
+                loading="lazy"
+                data-lightbox
+                data-caption="El nostre ramat a la Pobla de Carivenys."
+              />
+            </div>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/ramat-xai-mare.jpg"
-              alt="Xai acabat de néixer al costat de la seva mare"
-              loading="lazy"
-              data-lightbox
-              data-caption="Els més petits del ramat."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-xai-mare.jpg"
+                alt="Xai acabat de néixer al costat de la seva mare"
+                loading="lazy"
+                data-lightbox
+                data-caption="Els més petits del ramat."
+              />
+            </div>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/ramat-maria-nado.jpg"
-              alt="Somriures entre les ovelles"
-              loading="lazy"
-              data-lightbox
-              data-caption="Vida rural a La Carivenya."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-maria-nado.jpg"
+                alt="Somriures entre les ovelles"
+                loading="lazy"
+                data-lightbox
+                data-caption="La Carivenya."
+              />
+            </div>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/ramat-pastora-turonet.jpg"
-              alt="Pasturant el ramat pel turó"
-              loading="lazy"
-              data-lightbox
-              data-caption="Sortint a pasturar."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-pastora-turonet.jpg"
+                alt="Pasturant el ramat pel turó"
+                loading="lazy"
+                data-lightbox
+                data-caption="Sortint a pasturar."
+              />
+            </div>
           </figure>
-          <figure class="vis-card">
-            <img
-              src="assets/images/ramat-menjadora.jpg"
-              alt="Cuidant els xais a la menjadora"
-              loading="lazy"
-              data-lightbox
-              data-caption="Cura diària del ramat."
-            />
+          <figure class="frame">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-menjadora.jpg"
+                alt="Cuidant els xais a la menjadora"
+                loading="lazy"
+                data-lightbox
+                data-caption="Cura diària del ramat."
+              />
+            </div>
           </figure>
-          <figure class="vis-card flock-card--lg">
-            <img
-              src="assets/images/ramat-bosc-xais.jpg"
-              alt="Ovelles i xais pasturant entre pins i roca"
-              loading="lazy"
-              data-lightbox
-              data-caption="Pastura en llibertat pels boscos i marges."
-            />
+          <figure class="frame flock-card--lg">
+            <div class="frame-media">
+              <img
+                src="assets/images/ramat-bosc-xais.jpg"
+                alt="Ovelles i xais pasturant entre pins i roca"
+                loading="lazy"
+                data-lightbox
+                data-caption="Pastura en llibertat pels boscos i marges."
+              />
+            </div>
           </figure>
         </div>
       </div>
     </section>
 
     <!-- Section 3: Instagram Carousel (@lacarivenya) -->
-    <section class="section section--cream" id="instagram">
+    <section class="section section--white" id="instagram">
       <div class="container">
+        <div class="section-bar reveal">
+          <p class="micro-label">Instagram</p>
+          <p class="micro-note">@lacarivenya</p>
+        </div>
+
         <div class="ig-widget-header reveal">
           <a
             href="https://www.instagram.com/lacarivenya/"
@@ -444,7 +460,7 @@
             rel="noopener noreferrer"
             class="ig-profile"
           >
-            <span class="ig-avatar-ring">
+            <span class="ig-avatar">
               <img
                 src="assets/images/ramat-xai-cara.jpg"
                 alt="Perfil @lacarivenya"
@@ -453,7 +469,7 @@
             </span>
             <span>
               <strong class="ig-handle">@lacarivenya</strong>
-              <span class="ig-meta">Instagram · La Pobla de Carivenys</span>
+              <span class="ig-meta">La Pobla de Carivenys</span>
             </span>
           </a>
 
@@ -465,7 +481,7 @@
                 id="carousel-prev"
                 aria-label="Imatges anteriors"
               >
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" aria-hidden="true">
                   <path d="M12.5 4.5L7 10l5.5 5.5" />
                 </svg>
               </button>
@@ -475,7 +491,7 @@
                 id="carousel-next"
                 aria-label="Imatges següents"
               >
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" aria-hidden="true">
                   <path d="M7.5 4.5L13 10l-5.5 5.5" />
                 </svg>
               </button>
@@ -485,12 +501,12 @@
               href="https://www.instagram.com/lacarivenya/"
               target="_blank"
               rel="noopener noreferrer"
-              class="btn btn--instagram"
+              class="btn btn--solid"
             >
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-                <circle cx="12" cy="12" r="4.2" />
-                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.4" cy="6.6" r="0.8" fill="currentColor" stroke="none" />
               </svg>
               <span>Seguir a Instagram</span>
             </a>
@@ -498,7 +514,7 @@
         </div>
       </div>
 
-      <!-- Full-bleed horizontal Instagram carousel -->
+      <!-- Full-bleed horizontal sharp filmstrip carousel -->
       <div class="ig-carousel-shell reveal">
         <div
           class="ig-carousel"
@@ -515,9 +531,6 @@
               data-lightbox
               data-caption="Com a element decoratiu, sobre cadires, al bressol, ioga o per als animals de companyia."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -528,9 +541,6 @@
               data-lightbox
               data-caption="Suavitat i escalfor natural per als més petits."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -541,9 +551,6 @@
               data-lightbox
               data-caption="Tonalitats naturals: blanc, crema, pigallat i marró fosc."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -554,9 +561,6 @@
               data-lightbox
               data-caption="Un dels nostres xais."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -567,9 +571,6 @@
               data-lightbox
               data-caption="A la parada amb les nostres pells artesanals."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -580,9 +581,6 @@
               data-lightbox
               data-caption="Acabat i segellat a mà."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -593,9 +591,6 @@
               data-lightbox
               data-caption="Estora de joc infantil."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -606,9 +601,6 @@
               data-lightbox
               data-caption="Pastura i bosc."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -619,9 +611,6 @@
               data-lightbox
               data-caption="Textura 100% natural."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -632,9 +621,6 @@
               data-lightbox
               data-caption="Ovelles de tots els tons naturals."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -645,9 +631,6 @@
               data-lightbox
               data-caption="Tardes de sol amb el ramat."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -658,9 +641,6 @@
               data-lightbox
               data-caption="Tornant cap al corral al capvespre."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <article class="ig-slide">
@@ -671,9 +651,6 @@
               data-lightbox
               data-caption="Al prat amb el ramat."
             />
-            <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer" class="ig-slide-badge" aria-label="Veure a Instagram">
-              <span>@lacarivenya</span>
-            </a>
           </article>
 
           <a
@@ -682,94 +659,89 @@
             rel="noopener noreferrer"
             class="ig-slide ig-slide--cta"
           >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-              <circle cx="12" cy="12" r="4.2" />
-              <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.4" cy="6.6" r="0.8" fill="currentColor" stroke="none" />
             </svg>
-            <strong>Més a @lacarivenya</strong>
+            <strong>@lacarivenya</strong>
             <span>Obrir Instagram →</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Section 4: Contacte directe -->
-    <section class="section section--earth" id="contacte">
+    <!-- Section 4: Obsidian Architectural Contact Band -->
+    <section class="section section--dark" id="contacte">
       <div class="container">
-        <div class="contact-header reveal">
-          <p class="eyebrow eyebrow--light">Contacte</p>
-          <h2 class="section-title section-title--light">Escriu-nos</h2>
+        <div class="section-bar section-bar--dark reveal">
+          <p class="micro-label micro-label--light">Contacte</p>
+          <p class="micro-note micro-note--light">La Pobla de Carivenys · Santa Coloma de Queralt</p>
         </div>
 
-        <div class="contact-cards reveal">
-          <article class="contact-card contact-card--wa">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
-                <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
-              </svg>
-            </div>
-            <p class="contact-card-label">WhatsApp i telèfon</p>
-            <h3 class="contact-card-value">+34 618 39 13 15</h3>
-            <div class="contact-card-actions">
+        <div class="section-intro reveal">
+          <h2 class="section-title section-title--light">Escriu-nos.</h2>
+        </div>
+
+        <div class="contact-grid reveal">
+          <article class="contact-cell">
+            <p class="micro-label micro-label--light">WhatsApp i telèfon</p>
+            <h3 class="contact-value">+34 618 39 13 15</h3>
+            <div class="contact-actions">
               <a
                 href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn--whatsapp btn--full"
+                class="btn btn--light"
               >
-                Enviar un WhatsApp
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
+                  <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Enviar un WhatsApp</span>
               </a>
-              <a href="tel:+34618391315" class="contact-secondary-link">
+              <a href="tel:+34618391315" class="text-link text-link--light">
                 Trucar al +34 618 39 13 15
               </a>
             </div>
           </article>
 
-          <article class="contact-card contact-card--ig">
-            <div class="contact-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
-                <circle cx="12" cy="12" r="4.2" />
-                <circle cx="17.5" cy="6.5" r="0.9" fill="currentColor" stroke="none" />
-              </svg>
-            </div>
-            <p class="contact-card-label">Instagram</p>
-            <h3 class="contact-card-value">@lacarivenya</h3>
-            <div class="contact-card-actions">
+          <article class="contact-cell">
+            <p class="micro-label micro-label--light">Instagram</p>
+            <h3 class="contact-value">@lacarivenya</h3>
+            <div class="contact-actions">
               <a
                 href="https://www.instagram.com/lacarivenya/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn--instagram btn--full"
+                class="btn btn--outline-light"
               >
-                Visitar Instagram
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.4" cy="6.6" r="0.8" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Visitar Instagram</span>
               </a>
-              <span class="contact-secondary-note">instagram.com/lacarivenya</span>
+              <span class="contact-note">instagram.com/lacarivenya</span>
             </div>
           </article>
         </div>
-
-        <p class="contact-location reveal">
-          La Pobla de Carivenys · Santa Coloma de Queralt
-        </p>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Minimalist Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="footer-name">La Carivenya</span>
-        <span class="footer-tagline">Pells d'ovella artesanals</span>
-      </div>
+      <span class="footer-name">La Carivenya</span>
 
       <div class="footer-links">
         <a href="#pells">Les pells</a>
         <a href="#ramat">El ramat</a>
-        <a href="#instagram">Instagram</a>
+        <a href="https://www.instagram.com/lacarivenya/" target="_blank" rel="noopener noreferrer">
+          Instagram
+        </a>
         <a href="https://wa.me/34618391315" target="_blank" rel="noopener noreferrer">
           WhatsApp
         </a>
@@ -779,26 +751,11 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp button -->
-  <a
-    href="https://wa.me/34618391315?text=Hola!%20M%27agradaria%20saber%20m%C3%A9s%20sobre%20les%20pells%20d%27ovella%20de%20La%20Carivenya."
-    target="_blank"
-    rel="noopener noreferrer"
-    class="floating-wa"
-    aria-label="Contacta per WhatsApp al +34 618 39 13 15"
-  >
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.2A8.5 8.5 0 1 1 20.5 11.7Z" />
-      <path d="M9.3 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4 0 .6l-.4.5c-.1.2-.2.3 0 .6.3.6 1 1.3 1.7 1.7.3.2.5.1.6 0l.6-.5c.2-.1.4-.1.6 0l1.5.7c.2.1.4.3.4.5 0 .6-.4 1.3-1.1 1.5-.7.2-1.7.1-3-.5-1.5-.7-2.7-2-3.4-3.4-.6-1.1-.7-2.1-.5-2.8.1-.4.4-.7.7-.9Z" fill="currentColor" stroke="none" />
-    </svg>
-    <span>WhatsApp</span>
-  </a>
-
-  <!-- Image Lightbox -->
+  <!-- Stark Minimalist Lightbox -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de la fotografia" hidden>
     <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Tancar la imatge">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-        <path d="M6 6l12 12M18 6L6 18" />
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square">
+        <path d="M5 5l14 14M19 5L5 19" />
       </svg>
     </button>
     <figure class="lightbox-figure">

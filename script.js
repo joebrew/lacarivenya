@@ -313,7 +313,12 @@
           if (event.data === window.YT.PlayerState.PLAYING) {
             event.target.mute();
             if (videoWrap && !isPausedByUser) {
-              videoWrap.classList.add("is-playing");
+              // Wait briefly so YouTube's initial center overlay fades before revealing video
+              setTimeout(function () {
+                if (!isPausedByUser && videoWrap) {
+                  videoWrap.classList.add("is-playing");
+                }
+              }, 1400);
             }
           } else if (event.data === window.YT.PlayerState.ENDED) {
             event.target.seekTo(0);
