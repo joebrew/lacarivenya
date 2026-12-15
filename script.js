@@ -113,6 +113,74 @@
     });
   }
 
+  // Instagram Carousel controls & drag-to-scroll
+  const carousel = document.getElementById("ig-carousel");
+  const prevBtn = document.getElementById("carousel-prev");
+  const nextBtn = document.getElementById("carousel-next");
+
+  if (carousel) {
+    const getStep = function () {
+      const slide = carousel.querySelector(".ig-slide");
+      return slide ? (slide.getBoundingClientRect().width + 16) * 2 : 560;
+    };
+
+    if (prevBtn) {
+      prevBtn.addEventListener("click", function () {
+        carousel.scrollBy({ left: -getStep(), behavior: "smooth" });
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener("click", function () {
+        const atEnd = carousel.scrollLeft + carousel.clientWidth >= carousel.scrollWidth - 20;
+        if (atEnd) {
+          carousel.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+          carousel.scrollBy({ left: getStep(), behavior: "smooth" });
+        }
+      });
+    }
+
+    // Subtle pointer drag support for desktop mice without blocking clicks
+    let isDown = false;
+    let startX = 0;
+    let scrollStart = 0;
+    let dragged = false;
+
+    carousel.addEventListener("pointerdown", function (e) {
+      if (e.pointerType !== "mouse") return;
+      isDown = true;
+      dragged = false;
+      startX = e.clientX;
+      scrollStart = carousel.scrollLeft;
+    });
+
+    window.addEventListener("pointermove", function (e) {
+      if (!isDown) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 6) {
+        dragged = true;
+        carousel.scrollLeft = scrollStart - dx;
+      }
+    });
+
+    window.addEventListener("pointerup", function () {
+      isDown = false;
+    });
+
+    carousel.addEventListener(
+      "click",
+      function (e) {
+        if (dragged) {
+          e.preventDefault();
+          e.stopPropagation();
+          dragged = false;
+        }
+      },
+      true
+    );
+  }
+
   // Lightbox for photography
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightbox-img");
@@ -182,11 +250,8 @@
   const iconPlay = videoToggle ? videoToggle.querySelector(".icon-play") : null;
   const toggleLabel = videoToggle ? videoToggle.querySelector(".video-toggle-label") : null;
 
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
   let ytPlayer = null;
-  let isPausedByUser = prefersReducedMotion;
+  let isPausedByUser = reducedMotion;
 
   function updateToggleUI(paused) {
     if (!videoToggle) return;
@@ -237,7 +302,6 @@
             iframe.setAttribute("tabindex", "-1");
             iframe.setAttribute("aria-hidden", "true");
           }
-          // Always strictly muted (without sound)
           event.target.mute();
           if (isPausedByUser) {
             event.target.pauseVideo();
@@ -252,7 +316,6 @@
               videoWrap.classList.add("is-playing");
             }
           } else if (event.data === window.YT.PlayerState.ENDED) {
-            // Seamless fallback loop
             event.target.seekTo(0);
             event.target.mute();
             event.target.playVideo();
